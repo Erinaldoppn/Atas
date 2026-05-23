@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#004a8d" # Azul da Cruz
+backgroundColor = "#ffffff" # Branco
+secondaryBackgroundColor = "#f1f3f6" # Cinza bem claro para campos
+textColor = "#1e1e1e" # Texto quase preto
+font = "sans serif"
